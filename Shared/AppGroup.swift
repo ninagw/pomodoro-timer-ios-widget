@@ -8,7 +8,7 @@
 import Foundation
 
 enum AppGroup {
-    static let identifier = "group.com.ninaweber.pomodorotimer"
+    static let identifier = "group.com.ninaweber.PomodoroTimer2026"
     
     static var userDefaults: UserDefaults {
         UserDefaults(suiteName: identifier) ?? .standard
